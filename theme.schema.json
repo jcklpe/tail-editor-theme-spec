@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tail-editor-theme/0.1",
+  "type": "object",
+  "required": ["schema", "id", "name", "variants"],
+  "properties": {
+    "schema": { "const": "tail-editor-theme/0.1" },
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "author": { "type": "string" },
+    "variants": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "light": { "$ref": "#/$defs/palette" },
+        "dark": { "$ref": "#/$defs/palette" }
+      },
+      "additionalProperties": false
+    },
+    "typography": {
+      "type": "object",
+      "properties": {
+        "sans": { "type": "string" },
+        "mono": { "type": "string" },
+        "fontSize": { "type": "string" },
+        "lineHeight": { "type": "string" },
+        "measure": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "palette": {
+      "type": "object",
+      "required": ["ink", "paper", "chrome", "line", "accent", "danger"],
+      "properties": {
+        "ink": { "type": "string" },
+        "paper": { "type": "string" },
+        "chrome": { "type": "string" },
+        "line": { "type": "string" },
+        "borderControl": { "type": "string" },
+        "accent": { "type": "string" },
+        "onAccent": { "type": "string" },
+        "danger": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}
