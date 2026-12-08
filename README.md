@@ -1,5 +1,7 @@
 # tail-editor-theme-spec
 
+![Tail Editor theme spec](assets/readme-banner.png)
+
 Specification (`tail-editor-theme/0.1`) for visual appearance and typography themes in [`tail-editor`](https://github.com/jcklpe/tail-editor).
 
 ## Files
